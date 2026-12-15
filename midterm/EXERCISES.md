@@ -26,7 +26,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 
 ## Track A – no programming
 
-### Exercise A1: Visualizing existing data
+### Exercise A1: _Visualizing existing data_
 
 **Result**
 
@@ -51,7 +51,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
-### Exercise A2: QGIS to Blender
+### Exercise A2: _QGIS to Blender_
 
 **Result**
 
@@ -69,7 +69,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
-### Exercise A3: 3D building in Blender
+### Exercise A3: _3D building in Blender_
 
 **Result**
 
@@ -87,7 +87,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
-### Exercise A4: OSM to 3D model
+### Exercise A4: _OSM to 3D model_
 
 **Result**
 
@@ -110,7 +110,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
-### Exercise A5: _name of the exercise_
+### Exercise A5: _Twinmotion_
 
 **Result**
 
@@ -121,9 +121,9 @@ _Optional: link to an output file or online result._
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  _For the final sub-assignment, I created a video of the model I developed. This was particularly interesting because it brought together all the components from the previous assignments. It now becomes clearer why those earlier tasks were significant and how they can be applied in later stages. Producing the video was a valuable experience; it brought to light details that I hadn’t even considered while working on the earlier assignments. Because so many different layers converge into a single model, these aspects become much more apparent—especially when experimenting with the positioning of roads and buildings, which are now very well aligned with one another. Furthermore, it is clear that the Level of Detail (LOD) is crucial when fleshing out the buildings. In hindsight, I feel that the LOD I used was perhaps too low; personally, I prefer a higher level of detail for buildings, as it helps to give them more character and a greater sense of presence._
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  _While working on this assignment, I struggled significantly with applying materials to buildings. Placing various materials or objects into the model was quite straightforward, and I managed that part well. However, I had a great deal of difficulty applying materials to individual buildings. For some reason, Twinmotion treated each building as a single object, which meant I could only assign one type of material per building—even though, ideally, I would have wanted to apply different materials to the facades and the roofs. Unfortunately, I couldn't achieve this even for the building I created myself; despite having modeled it as separate objects in Blender, I was unable to apply different materials to the various components once in Twinmotion. I searched extensively online for a solution but couldn't find the right answer. Fortunately, I was at least able to apply different materials to different buildings._
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
