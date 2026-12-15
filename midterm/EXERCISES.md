@@ -30,16 +30,26 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 
 **Result**
 
-![Exercise A1 result](figures/track-a/a1_result.png)
+<figure>
+  <img src="figures/track-a/Ex1_result01.png" alt="Exercise A1.1 result">
+  <figcaption>Figure A1.1: Editing and exporting GeoTIFF data using TerreSculptor</figcaption>
+</figure>
 
-_Optional: link to an output file or online result._
+<br>
+
+<figure>
+  <img src="figures/track-a/Ex1_result02.png" alt="Exercise A1.2 result">
+  <figcaption>Figure A1.2: Combining wavefront OBJ data in Blender</figcaption>
+</figure>
+
+<br>
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+   Initially, I simply followed the steps as prescribed on Canvas. This step-by-step guide is very helpful, especially since I am completely unfamiliar with the software programs that need to be used. As I work through the steps, I try to consider the reasoning behind each one, helping me develop a logical thought process. I found the steps for this particular sub-assignment to be relatively straightforward, which allowed me to complete it quite quickly.
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+   These programs are completely new to me. I have never worked with them before, so I have to spend a lot of time exploring how they function and figuring out which options to select for specific steps. While the step-by-step guides provide some direction, I often still have to discover for myself how certain things work. Sometimes, I try going back a step in the guide and selecting different options than originally intended, just to see what happens within the program. In this way, I am trying to gain a better understanding of how the software works.
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
