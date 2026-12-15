@@ -1,7 +1,7 @@
 # Midterm Assignment – Answer Sheet
 
-**Student name:** _your name_
-**Date:** _submission date_
+**Student name:** Wessel Dommerholt
+**Date:** 16-12-2026
 
 ## Preparation: existing Digital Twins
 
