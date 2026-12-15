@@ -69,20 +69,21 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
-### Exercise A3: _name of the exercise_
+### Exercise A3: 3D building in Blender
 
 **Result**
 
-![Exercise A3 result](figures/track-a/a3_result.png)
-
-_Optional: link to an output file or online result._
+<figure>
+  <img src="figures/track-a/Ex3_result.png" alt="Exercise A3 result">
+  <figcaption>Figure A3: Result of Exercise A3</figcaption>
+</figure>
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  _While working on sub-assignment 3, I spent a significant amount of time experimenting with the various modeling tools in Blender. As previously mentioned, I was completely unfamiliar with Blender, so it required a fair bit of adjustment on my part. Although I am proficient in other modeling software—such as Revit—Blender is a very different experience. Building on the insights gained from this experimentation, I proceeded using the base layout I had created for sub-assignment 2. This resulted in the building design shown in the figure above. I made a conscious effort to explore different facade elements, which led to varied window frame configurations, among other features. Furthermore, the building’s height varies across different sections, creating a dynamic, playful composition. The design was also adjusted where it crosses the waterway: the underside of the structure is elevated, allowing the water to flow freely beneath it._
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  _While developing the building, I struggled significantly with creating offsets in the facades. When I was first learning the basic modelling tools, I practiced all the various options on a small, simple block—a task that eventually became quite manageable. However, when I moved on to the actual building, the situation was entirely different; the complex shapes required a completely different approach. It took a great deal of time and effort to model everything correctly. Eventually, I reached out to a classmate to see how he had handled this part of the project. His input was incredibly helpful, as he was able to share tips on challenges he had encountered himself. This made a huge difference in the development process, and I believe the final result turned out well._
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
