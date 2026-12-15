@@ -42,31 +42,30 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
   <figcaption>Figure A1.2: Combining wavefront OBJ data in Blender</figcaption>
 </figure>
 
-<br>
-
 **Reflection**
 
 - **What did you do?**
-   Initially, I simply followed the steps as prescribed on Canvas. This step-by-step guide is very helpful, especially since I am completely unfamiliar with the software programs that need to be used. As I work through the steps, I try to consider the reasoning behind each one, helping me develop a logical thought process. I found the steps for this particular sub-assignment to be relatively straightforward, which allowed me to complete it quite quickly.
+   _Initially, I simply followed the steps as prescribed on Canvas. This step-by-step guide is very helpful, especially since I am completely unfamiliar with the software programs that need to be used. As I work through the steps, I try to consider the reasoning behind each one, helping me develop a logical thought process. I found the steps for this particular sub-assignment to be relatively straightforward, which allowed me to complete it quite quickly._
 - **What did you struggle with, and how did you solve it?**
-   These programs are completely new to me. I have never worked with them before, so I have to spend a lot of time exploring how they function and figuring out which options to select for specific steps. While the step-by-step guides provide some direction, I often still have to discover for myself how certain things work. Sometimes, I try going back a step in the guide and selecting different options than originally intended, just to see what happens within the program. In this way, I am trying to gain a better understanding of how the software works.
+   _These programs are completely new to me. I have never worked with them before, so I have to spend a lot of time exploring how they function and figuring out which options to select for specific steps. While the step-by-step guides provide some direction, I often still have to discover for myself how certain things work. Sometimes, I try going back a step in the guide and selecting different options than originally intended, just to see what happens within the program. In this way, I am trying to gain a better understanding of how the software works._
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
-### Exercise A2: _name of the exercise_
+### Exercise A2: QGIS to Blender
 
 **Result**
 
-![Exercise A2 result](figures/track-a/a2_result.png)
-
-_Optional: link to an output file or online result._
+<figure>
+  <img src="figures/track-a/Ex2_result.png" alt="Exercise A2 result">
+  <figcaption>Figure A2: Result of Exercise A2</figcaption>
+</figure>
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  _While working on this, I tried to follow the prescribed steps precisely. However, because I was unfamiliar with the software, this took a significant amount of time. On the other hand, working with these tools has allowed me to learn a great deal about new programs, which is a huge advantage. Despite my initial lack of familiarity with the software, I believe I have successfully laid the groundwork for the subsequent assignments._
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  _Looking back at this assignment, it is actually quite simple. However, that was not the case while I was working on it. On several occasions, I couldn't quite reach the desired outcome, which meant I had to take a step back. In truth, this assignment was largely a process of trial and error for me. Yet, by trying again and again, I eventually succeeded. Persisting in this way also helps me get a better feel for how these programs work—something I was completely unfamiliar with, as I mentioned earlier._
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
