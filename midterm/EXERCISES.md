@@ -87,20 +87,26 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
-### Exercise A4: _name of the exercise_
+### Exercise A4: OSM to 3D model
 
 **Result**
 
-![Exercise A4 result](figures/track-a/a4_result.png)
+<figure>
+  <img src="figures/track-a/Ex4_result01.png" alt="Exercise A4.1 result">
+  <figcaption>Figure A4.1: Filtering the OSM data and exporting the road network to shapefiles</figcaption>
+</figure>
 
-_Optional: link to an output file or online result._
+<figure>
+  <img src="figures/track-a/Ex4_result02.png" alt="Exercise A4.2 result">
+  <figcaption>Figure A4.2: Importing and adjusting a shapefile in Blender</figcaption>
+</figure>
 
 **Reflection**
 
 - **What did you do?**
-  _Your answer here._
+  _First, I followed the standard steps as outlined for this sub-assignment. This resulted in an overview containing a complete road network on and around the campus. Various attributes have been assigned to this road network, allowing it to be subdivided into different components—for instance, distinguishing between major roads and minor roads, as well as separating vehicle lanes from pedestrian and bicycle paths. By adjusting the line thickness, I aimed to visually differentiate between the major roads and the smaller roads or paths. Exporting this data ultimately produced a base layer that can be used within the Twinmotion software._
 - **What did you struggle with, and how did you solve it?**
-  _Your answer here._
+  _At the beginning, I really struggled with which code to use in QGIS to designate various components. Initially, it was quite difficult to figure out which elements belonged to which components. It required a significant amount of investigation, but eventually, a certain logic began to emerge. I started by filtering the different types of roads. By assigning distinct colors to these roads, I gained a much clearer overview of which ones I had already processed and which ones still needed to be highlighted. At one point, I became dissatisfied with the result, as I realized I had created two separate categories that should actually be grouped into a single one—specifically, "walking paths" and "pathways." Consequently, I removed one of the categories and then developed a code that allowed me to select both types under a single, unified category._
 - **How useful is it for your own digital twin? Will you use it in your final?**
   _Your answer here._
 
