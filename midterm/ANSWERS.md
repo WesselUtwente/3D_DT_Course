@@ -99,8 +99,6 @@ _The 3DBAG LoD 2.2 dataset for tile 9-896-740 provides the core 3D geometry of i
 
 ### 3.3 Flowchart
 
-Show the relationships and processes that need to occur in your Digital Twin. Save an image in `figures/` or write the flowchart in [Mermaid](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams).
-
 ![Flowchart of the Digital Twin](figures/track-a/Flowchart.png)
 
 _Note: The flowchart is created with the use of AI._
