@@ -114,9 +114,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 
 **Result**
 
-![Exercise A5 result](figures/track-a/a5_result.png)
-
-_Optional: link to an output file or online result._
+_Link to output file: https://youtu.be/_W88mK7vsGM_
 
 **Reflection**
 
