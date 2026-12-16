@@ -35,7 +35,7 @@
 
 ### 1.1 Your study case
 
-**Study case:** _Assessment of suitability for solar panels and investment potential at both the individual roof level and the neighborhood level, within 3DBAG tile 9-896-740. The tile covers an area in the Westerbouwlanden neighborhood in Vriezenveen, the Netherlands. The prototype integrates 3D building geometry (roof surfaces at LoD 2.2), the surrounding topographical context, criteria for solar irradiance and orientation, and the energy context of the neighborhood. The results were validated against actual solar energy yield data from the student’s own residence (located within the selected 3DBAG tile) over the past year._
+**Study case:** _Assessment of suitability for solar panels and investment potential at both the individual roof level and the neighborhood level, within 3DBAG tile 9-896-740. The tile covers an area in the Westerbouwlanden neighborhood in Vriezenveen, the Netherlands. The prototype integrates 3D building geometry (roof surfaces at LoD 2.2), the surrounding topographical context, criteria for solar irradiance and orientation, and the energy context of the neighborhood. The results will be validated against actual solar energy yield data from the student’s own residence (located within the selected 3DBAG tile) over the past year._
 
 **What is your Digital Twin goal?**
 
@@ -79,8 +79,8 @@ The Table below explains which data is needed, whether it is available, and whet
 | _3DBAG Tile 9-896-740 (LoD 2.2)_ | _Provide 3D building geometry with individual roof surfaces (area, tilt, azimuth, height) for every building in the AOI._ | _Yes._ | _Open source._ | _3DBAG (https://3dbag.nl/en/download?tid=9-896-740)_ | _Download different formats available from 3DBAG site._ |
 | _Elevation & base/context layers (AHN)_ | _Provide terrain elevation, building/address context, and base map context_ | _Yes._ | _Open source._ | _AHN (https://basisdata.nl/hwh-ahn/AUX/bladwijzer/index.html?x=236639.5535&y=490581.41712&z=9&index=TOP)_ | _Number 28BZ2 is needed and that data will be collected_ |
 | _Solar irradiance & yield reference (PVGIS)_ | _Provide reference solar irradiance and specific yield by tilt and orientation (with focus on south-facing surfaces)_ | _Yes._ | _Open source._ | _EU JRC PVGIS (https://re.jrc.ec.europa.eu/pvg_tools/en/)_ | _Query reference values for relevant roof tilts and orientations_ |
-| _Neighborhood/wijk energy & solar statistics_ | _Provide neighborhood context on existing solar installations/capacity and energy indicators_ | _Yes._ | _Open source._ | _CBS (https://www.cbs.nl) & Regionale Klimaatmonitor (https://klimaatmonitor.databank.nl)_ | _To retrieve neighborhood/wijk figures as context_ |
-| _Personal past year solar generation data_ | _Serve as a practical local reference benchmark (annual kWh per kWp) to ground and test yield assumptions_ | _Yes._ | _Personal/ privata data_ | _Personal home solar monitoring export of last year_ | _Process locally into an (if possible) anonymized benchmark value_ |
+| _Neighborhood/wijk energy & solar statistics_ | _Provide neighborhood context on existing solar installations/capacity and energy indicators_ | _Yes / partly_ | _Open source._ | _CBS (https://www.cbs.nl) & Regionale Klimaatmonitor (https://klimaatmonitor.databank.nl)_ | _To retrieve neighborhood/wijk figures as context_ |
+| _Personal past year solar generation data_ | _Serve as a practical local reference benchmark (annual kWh per kWp) to ground and test yield assumptions_ | _Yes._ | _Personal/ private data_ | _Personal home solar monitoring export of last year_ | _Process locally into an anonymized benchmark value_ |
 
 ## 3. Process and Analysis
 
