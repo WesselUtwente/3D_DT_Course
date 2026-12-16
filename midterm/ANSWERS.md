@@ -39,7 +39,7 @@
 
 **What is your Digital Twin goal?**
 
-_To support homeowners and a neighborhood energy coordinator in deciding whether investing in solar panels for a specific roof—and for the neighborhood as a whole within zone 9-896-740—makes sense from both a spatial and energy-related perspective; this involves estimating how many panels can fit on a roof surface, evaluating the roof's orientation relative to the sun and the impact of shading from the surrounding environment, and comparing the expected annual yield against a benchmark for actual local energy generation._
+_To support homeowners and a neighborhood energy coordinator in deciding whether investing in solar panels for a specific roof, and for the neighborhood as a whole within zone 9-896-740, makes sense from both a spatial and energy-related perspective; this involves estimating how many panels can fit on a roof surface, evaluating the roof's orientation relative to the sun and the impact of shading from the surrounding environment, and comparing the expected annual yield against a benchmark for actual local energy generation._
 
 **What questions can your Digital Twin answer?**
 
@@ -80,6 +80,9 @@ Explain which data you need, whether it is available, and whether it is open sou
 | Data needed | Purpose in the Digital Twin | Available? (yes / no / partly) | Open source or proprietary | Source and link | How you will collect or access it |
 | --- | --- | --- | --- | --- | --- |
 | _3DBAG Tile 9-896-740 (LoD 2.2)_ | _Provide 3D building geometry with individual roof surfaces (area, tilt, azimuth, height) for every building in the AOI._ | _Yes._ | _Open source._ | _3DBAG (https://3dbag.nl/en/download?tid=9-896-740)_ | _Download different formats available from 3DBAG site._ |
+| _Elevation & base/context layers (AHN)_ | _Provide terrain elevation, building/address context, and base map context_ | _Yes._ | _Open source._ | _AHN (https://basisdata.nl/hwh-ahn/AUX/bladwijzer/index.html?x=236639.5535&y=490581.41712&z=9&index=TOP)_ | _Number 28BZ2 is needed and that data will be collected_ |
+| _To be filled in_ | _To be filled in_ | _Yes._ | _---- _ | _---_ | _----_ |
+| _To be filled in_ | _To be filled in_ | _Yes._ | _---- _ | _---_ | _----_ |
 | _To be filled in_ | _To be filled in_ | _Yes._ | _---- _ | _---_ | _----_ |
 
 Add as many datasets as you need.
@@ -92,7 +95,10 @@ _The 3DBAG LoD 2.2 dataset for tile 9-896-740 provides the core 3D geometry of i
 
 ### 3.2 How can you process the data?
 
-_Your answer here._
+1. **Extract and inspect 3D roof faces:** _Load 3DBAG tile 9-896-740 (LoD 2.2) together with AHN terrain and PDOK BAG/BRT context layers into QGIS or ArcGIS Pro, and separate the individual roof surfaces per building._
+2. **Compute roof orientation and panel capacity:** _Calculate each roof surface's area (m²), slope, and azimuth (0°–360°), classify its orientation relative to south (Good / Moderate / Poor), and estimate the number of solar panels and peak capacity (kWp) using standard panel dimensions (~1.9 m², ~420 Wp) and usable-area factors (~65% for pitched roofs, ~45% for flat roofs)._
+3. **Evaluate shadow impact and annual yield:** _Perform 3D sun and shadow checks for key reference dates (March 21, June 21, and December 21) and estimate annual electricity yield (kWh/year) per roof face by combining PVGIS orientation/irradiance factors with an anonymized local generation benchmark (kWh/kWp) derived from the past year._
+4. **Aggregate and publish:** _Aggregate the building-level results to the full neighborhood tile (9-896-740) to evaluate the "all suitable south-oriented roofs" scenario, and publish the processed 3D layers and indicators as an open web scene / OGC-compliant service (such as WMS/WFS or 3D Tiles) for interactive user exploration._
 
 ### 3.3 Flowchart
 
@@ -106,6 +112,9 @@ Show the relationships and processes that need to occur in your Digital Twin. Sa
 
 | Step | Method | Tool | Why this choice? |
 | --- | --- | --- | --- |
+| _Processing or visualization step_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
+| _Processing or visualization step_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
+| _Processing or visualization step_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
 | _Processing or visualization step_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
 
 ## 4. Insights
