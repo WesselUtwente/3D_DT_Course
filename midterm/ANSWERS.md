@@ -35,29 +35,31 @@
 
 ### 1.1 Your study case
 
-**Study case:** _Your answer here._
+**Study case:** _Assessment of suitability for solar panels and investment potential at both the individual roof level and the neighborhood level, within 3DBAG tile 9-896-740. The tile covers an area in the Westerbouwlanden neighborhood in Vriezenveen, the Netherlands. The prototype integrates 3D building geometry (roof surfaces at LoD 2.2), the surrounding topographical context, criteria for solar irradiance and orientation, and the energy context of the neighborhood. The results were validated against actual solar energy yield data from the student’s own residence (located within the selected 3DBAG tile) over the past year._
 
 **What is your Digital Twin goal?**
 
-_Your answer here._
+_To support homeowners and a neighborhood energy coordinator in deciding whether investing in solar panels for a specific roof—and for the neighborhood as a whole within zone 9-896-740—makes sense from both a spatial and energy-related perspective; this involves estimating how many panels can fit on a roof surface, evaluating the roof's orientation relative to the sun and the impact of shading from the surrounding environment, and comparing the expected annual yield against a benchmark for actual local energy generation._
 
 **What questions can your Digital Twin answer?**
 
-- _Your answer here._
+- _How many standard solar panels (and how much peak capacity in kWp) can realistically fit on each individual roof face of a house and across all buildings in 3DBAG tile 9-896-740?_
+- _How favorable is the orientation (azimuth and tilt angle) of each roof surface in relation to the sun, and to what extent do surrounding buildings or the terrain cast shadows on this surface during the day (while there is daylight)?_
+- _Based on roof capacity, orientation, shading, and a realistic reference value for solar energy yield from the past year (kWh/kWp), is it worthwhile to install solar panels on a specific home or roof surface? And what is the total potential yield if suitable, south-facing roofs in the area were to be equipped with solar panels?_
 
 **Who are your target audience and stakeholders?**
 
-Add one row for each stakeholder.
-
 | Stakeholder | Who are they? | What would make them happy? | What do they demand from a Digital Twin? | Geoinformation literacy (low / medium / high) | Domain knowledge of the theme (low / medium / high) |
 | --- | --- | --- | --- | --- | --- |
+| _Homeowner (primary user)_ | _Owner of a house within tile 9-896-740 considering whether to invest in solar panels._ | _A clear, honest assessment per roof face (suitable vs. less suitable), estimated panel count and annual kWh yield, and clear caveats before requesting installer quotes._ | _Interactive 3D view of their own roof faces, simple suitability labels, shadow slider, and understandable yield numbers without GIS coding._ | _Low–Medium (used to web maps and visual 3D viewers, no GIS programming background)._ | _Low–Medium (knows household electricity use and basic solar concepts, needs clear guidance on roof orientation and shading)._ |
+| _Neighborhood Energy Coordinator / Municipal Planner (Primary/Secondary)_ | _Local energy transition coordinator or municipal planner assessing collective solar potential in the neighborhood._ | _Seeing how individual roof suitability scales up to the entire tile 9-896-740 when south-oriented and suitable roofs are equipped with panels._ | _Toggle between single-roof view and neighborhood overview, aggregated capacity/yield indicators, and transparent data sources._ | _Medium (comfortable with spatial dashboards and neighborhood maps)._ | _Medium–High (familiar with neighborhood energy targets, solar adoption, and spatial constraints)._ |
 | _Name_ | _Your answer here._ | _Your answer here._ | _Your answer here._ | _Level and short reason_ | _Level and short reason_ |
 
 **Summary of the user requirements: what are the expected outcomes and measurements?**
 
 _Note_: this is not related to the performance of the Digital Twin nor to the quality of your work. Think of what are the users expectations and what are the things they want to see in the Digital Twin.
 
-_Your answer here._
+_Users expect an interactive 3D neighborhood scene covering 3DBAG tile 9-896-740 where they can inspect individual buildings and their distinct roof surfaces (My roof mode) as well as the wider neighborhood (Neighbourhood and Plan scenario modes). For each roof face, users want to see its orientation rating relative to the sun, the estimated number of solar panels that fit, potential shadow impacts over time, and estimated annual generation (kWh/year) grounded in real past-year local generation data—accompanied by transparent model limitations so users can make an informed preliminary investment decision._
 
 **How will you measure these outcomes?**
 
@@ -65,11 +67,9 @@ Define a few SMART indicators. Each indicator must be Specific, Measurable, Achi
 
 | Indicator name | Description | Unit of measurement | Frequency |
 | --- | --- | --- | --- |
-| _Example: Shaded sidewalks_ | _Sidewalk in shade at 15:00, measured with a 3D GIS shadow analysis._ | _% of sidewalk length_ | _Monthly_ |
-| _Indicator 1_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
-| _Indicator 2_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
-
-Add as many indicators as you need.
+| _Usable Panel Capacity per Roof Face_ | _Estimated number of standard solar panels (~1.8–2.0 $\text{m}^2$, ~400–440 Wp each) and total peak power that fit on a roof face after applying a usable-area factor (~65% for pitched roofs, ~45% for flat roofs) for margins and obstacles._ | _Number of panels and kWp_ | _Per roof face & aggregated per building / tile 9-896-740_ |
+| _Roof Orientation & Sun Suitability Score_ | _Classification of each roof face (Good / Moderate / Poor) based on azimuth relative to south (180°), roof tilt angle, and direct sun/shadow exposure at reference timestamps (March 21, June 21, December 21)._ | _Categorical score (Good / Moderate / Poor) & % direct sun hours_ | _Per roof face (evaluated across 3 seasonal reference dates)_ |
+| _Estimated Annual Solar Yield & Investment Worthiness_ | _Estimated annual electricity production calculated from roof-face kWp, orientation/tilt factor, and past-year home reference yield (kWh/kWp), translated into a preliminary recommendation (Worth considering / Conditional / Not recommended)._ | _kWh/year (MWh/year for neighborhood) & decision class_ | _Annually (Baseline vs. South-oriented neighborhood scenario)_ |
 
 ## 2. Collection and Interactions
 
@@ -79,7 +79,8 @@ Explain which data you need, whether it is available, and whether it is open sou
 
 | Data needed | Purpose in the Digital Twin | Available? (yes / no / partly) | Open source or proprietary | Source and link | How you will collect or access it |
 | --- | --- | --- | --- | --- | --- |
-| _Dataset_ | _Your answer here._ | _Your answer here._ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
+| _3DBAG Tile 9-896-740 (LoD 2.2)_ | _Provide 3D building geometry with individual roof surfaces (area, tilt, azimuth, height) for every building in the AOI._ | _Yes._ | _Open source._ | _3DBAG (https://3dbag.nl/en/download?tid=9-896-740)_ | _Download different formats available from 3DBAG site._ |
+| _To be filled in_ | _To be filled in_ | _Yes._ | _---- _ | _---_ | _----_ |
 
 Add as many datasets as you need.
 
@@ -87,7 +88,7 @@ Add as many datasets as you need.
 
 ### 3.1 How can the data interact with each other?
 
-_Your answer here._
+_The 3DBAG LoD 2.2 dataset for tile 9-896-740 provides the core 3D geometry of individual roof surfaces, spatially aligned with AHN terrain data and PDOK BAG/BRT base layers to represent the actual 3D built environment. For each roof surface, geometric attributes—such as area, slope, and azimuth relative to south—are combined with PVGIS solar irradiance factors and calibrated against a benchmark for solar energy generation (kWh/kWp) derived from the past year. Finally, neighborhood-wide 3D shading analyses assess whether neighboring structures obstruct otherwise favorable south-facing roofs; this links investment advice at the individual building level to total energy generation at the neighborhood level (contextualized using statistics from CBS and the Climate Monitor)._
 
 ### 3.2 How can you process the data?
 
