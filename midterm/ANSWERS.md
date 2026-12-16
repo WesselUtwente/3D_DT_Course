@@ -120,9 +120,9 @@ Show the relationships and processes that need to occur in your Digital Twin. Sa
 
 Create the mockup by hand, in Figma or with a similar tool, and save an image in `figures/`.
 
-<!-- Uncomment and update this line to show your image:
-![UI mockup of the Digital Twin](figures/ui-mockup.png)
--->
+![UI mockup of the Digital Twin](midterm/figures/track-a/UI-mockup.png)
+
+_Note: This figure is created with the use of AI._
 
 ### 4.2 User interaction and expected outcomes
 
