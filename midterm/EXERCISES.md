@@ -49,7 +49,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 - **What did you struggle with, and how did you solve it?**
    _These programs are completely new to me. I have never worked with them before, so I have to spend a lot of time exploring how they function and figuring out which options to select for specific steps. While the step-by-step guides provide some direction, I often still have to discover for myself how certain things work. Sometimes, I try going back a step in the guide and selecting different options than originally intended, just to see what happens within the program. In this way, I am trying to gain a better understanding of how the software works._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  _I will definitely use this in my final solutions. It will serve as one of the initial steps in developing the plan for the neighborhood where I live. The second output of this sub-assignment is particularly important, as it will identify the rooftops to which I will apply my analysis of potential solar energy capture._
 
 ### Exercise A2: _QGIS to Blender_
 
