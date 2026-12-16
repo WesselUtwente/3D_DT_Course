@@ -67,7 +67,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 - **What did you struggle with, and how did you solve it?**
   _Looking back at this assignment, it is actually quite simple. However, that was not the case while I was working on it. On several occasions, I couldn't quite reach the desired outcome, which meant I had to take a step back. In truth, this assignment was largely a process of trial and error for me. Yet, by trying again and again, I eventually succeeded. Persisting in this way also helps me get a better feel for how these programs work—something I was completely unfamiliar with, as I mentioned earlier._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  _I think this approach is less useful for my own digital twin. In principle, I won’t need to create any buildings or objects of my own. Instead, I will focus on the existing situation and how elements (such as solar panels) can be added to it. I don’t consider these to be major objects, and therefore there is no need to model them._
 
 ### Exercise A3: _3D building in Blender_
 
@@ -85,7 +85,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 - **What did you struggle with, and how did you solve it?**
   _While developing the building, I struggled significantly with creating offsets in the facades. When I was first learning the basic modelling tools, I practiced all the various options on a small, simple block—a task that eventually became quite manageable. However, when I moved on to the actual building, the situation was entirely different; the complex shapes required a completely different approach. It took a great deal of time and effort to model everything correctly. Eventually, I reached out to a classmate to see how he had handled this part of the project. His input was incredibly helpful, as he was able to share tips on challenges he had encountered himself. This made a huge difference in the development process, and I believe the final result turned out well._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  _Creating a building is not particularly relevant to my use case; therefore, I don’t think I will need it. However, the materialization of elements such as roofs could potentially play a role. Whether this will add value to my own Digital Twin remains to be seen. In any case, thanks to this sub-assignment, I now know how to go about it._
 
 ### Exercise A4: _OSM to 3D model_
 
@@ -108,7 +108,7 @@ The exercises count for 5% of the final grade (results 2% + reflection 3%). Comp
 - **What did you struggle with, and how did you solve it?**
   _At the beginning, I really struggled with which code to use in QGIS to designate various components. Initially, it was quite difficult to figure out which elements belonged to which components. It required a significant amount of investigation, but eventually, a certain logic began to emerge. I started by filtering the different types of roads. By assigning distinct colors to these roads, I gained a much clearer overview of which ones I had already processed and which ones still needed to be highlighted. At one point, I became dissatisfied with the result, as I realized I had created two separate categories that should actually be grouped into a single one—specifically, "walking paths" and "pathways." Consequently, I removed one of the categories and then developed a code that allowed me to select both types under a single, unified category._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  _This section will be of less added value for my own digital twin, as I do not intend to focus much on the development of roads. However, it is useful to know how to distinguish between different components within overviews. I might be able to apply this to differentiate between types of houses in my own digital twin, and to examine how this relates to solar energy generation and the use of solar panels._
 
 ### Exercise A5: _Twinmotion_
 
@@ -125,42 +125,6 @@ _Optional: link to an output file or online result._
 - **What did you struggle with, and how did you solve it?**
   _While working on this assignment, I struggled significantly with applying materials to buildings. Placing various materials or objects into the model was quite straightforward, and I managed that part well. However, I had a great deal of difficulty applying materials to individual buildings. For some reason, Twinmotion treated each building as a single object, which meant I could only assign one type of material per building—even though, ideally, I would have wanted to apply different materials to the facades and the roofs. Unfortunately, I couldn't achieve this even for the building I created myself; despite having modeled it as separate objects in Blender, I was unable to apply different materials to the various components once in Twinmotion. I searched extensively online for a solution but couldn't find the right answer. Fortunately, I was at least able to apply different materials to different buildings._
 - **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
+  _I will not be using this application for my own digital twin. While it is interesting to know that this application exists and to understand its capabilities, it offers no added value for my specific digital twin. My primary objective is to create an overview dashboard containing key performance indicators (KPIs). Since Twinmotion cannot display these KPIs, the application provides no added value in the context of my own digital twin._
 
 ---
-
-## Track B – advanced
-
-### Exercise B1: Cross-domain digital twin
-
-**Result**
-
-![Exercise B1 result](figures/track-b/b1_result.png)
-
-_Optional: link to your code, an output file or an online result._
-
-**Reflection**
-
-- **What did you do?**
-  _Your answer here._
-- **What did you struggle with, and how did you solve it?**
-  _Your answer here._
-- **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
-
-### Exercise B2: Sensor data integration
-
-**Result**
-
-![Exercise B2 result](figures/track-b/b2_result.png)
-
-_Optional: link to your code, an output file or an online result._
-
-**Reflection**
-
-- **What did you do?**
-  _Your answer here._
-- **What did you struggle with, and how did you solve it?**
-  _Your answer here._
-- **How useful is it for your own digital twin? Will you use it in your final?**
-  _Your answer here._
