@@ -5,9 +5,11 @@
 
 ## Preparation: existing Digital Twins
 
-### Example 1: _name of the Digital Twin_
+### Example 1: _Estimation of Shadows Cast by Urban Features (Biljecki et al., 2015)_
 
-**Link for access:** _URL_
+**Link for access:** _doi:10.3390/ijgi4042842_
+
+_https://doi.org/10.3390/ijgi4042842_
 
 | Question | Answer |
 | --- | --- |
