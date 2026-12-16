@@ -67,7 +67,7 @@ Define a few SMART indicators. Each indicator must be Specific, Measurable, Achi
 
 | Indicator name | Description | Unit of measurement | Frequency |
 | --- | --- | --- | --- |
-| _Usable Panel Capacity per Roof Face_ | _Estimated number of standard solar panels (~1.8–2.0 $\text{m}^2$, ~400–440 Wp each) and total peak power that fit on a roof face after applying a usable-area factor (~65% for pitched roofs, ~45% for flat roofs) for margins and obstacles._ | _Number of panels and kWp_ | _Per roof face & aggregated per building / tile 9-896-740_ |
+| _Usable Panel Capacity per Roof Face_ | _Estimated number of standard solar panels (~1.8–2.0 m², ~400–440 Wp each) and total peak power that fit on a roof face after applying a usable-area factor (~65% for pitched roofs, ~45% for flat roofs) for margins and obstacles._ | _Number of panels and kWp_ | _Per roof face & aggregated per building / tile 9-896-740_ |
 | _Roof Orientation & Sun Suitability Score_ | _Classification of each roof face (Good / Moderate / Poor) based on azimuth relative to south (180°), roof tilt angle, and direct sun/shadow exposure at reference timestamps (March 21, June 21, December 21)._ | _Categorical score (Good / Moderate / Poor) & % direct sun hours_ | _Per roof face (evaluated across 3 seasonal reference dates)_ |
 | _Estimated Annual Solar Yield & Investment Worthiness_ | _Estimated annual electricity production calculated from roof-face kWp, orientation/tilt factor, and past-year home reference yield (kWh/kWp), translated into a preliminary recommendation (Worth considering / Conditional / Not recommended)._ | _kWh/year (MWh/year for neighborhood) & decision class_ | _Annually (Baseline vs. South-oriented neighborhood scenario)_ |
 
@@ -81,11 +81,9 @@ Explain which data you need, whether it is available, and whether it is open sou
 | --- | --- | --- | --- | --- | --- |
 | _3DBAG Tile 9-896-740 (LoD 2.2)_ | _Provide 3D building geometry with individual roof surfaces (area, tilt, azimuth, height) for every building in the AOI._ | _Yes._ | _Open source._ | _3DBAG (https://3dbag.nl/en/download?tid=9-896-740)_ | _Download different formats available from 3DBAG site._ |
 | _Elevation & base/context layers (AHN)_ | _Provide terrain elevation, building/address context, and base map context_ | _Yes._ | _Open source._ | _AHN (https://basisdata.nl/hwh-ahn/AUX/bladwijzer/index.html?x=236639.5535&y=490581.41712&z=9&index=TOP)_ | _Number 28BZ2 is needed and that data will be collected_ |
-| _To be filled in_ | _To be filled in_ | _Yes._ | _---- _ | _---_ | _----_ |
-| _To be filled in_ | _To be filled in_ | _Yes._ | _---- _ | _---_ | _----_ |
-| _To be filled in_ | _To be filled in_ | _Yes._ | _---- _ | _---_ | _----_ |
-
-Add as many datasets as you need.
+| _Solar irradiance & yield reference (PVGIS)_ | _Provide reference solar irradiance and specific yield by tilt and orientation (with focus on south-facing surfaces)_ | _Yes._ | _Open source._ | _EU JRC PVGIS (https://re.jrc.ec.europa.eu/pvg_tools/en/)_ | _Query reference values for relevant roof tilts and orientations_ |
+| _Neighborhood/wijk energy & solar statistics_ | _Provide neighborhood context on existing solar installations/capacity and energy indicators_ | _Yes._ | _Open source._ | _CBS (https://www.cbs.nl) & Regionale Klimaatmonitor (https://klimaatmonitor.databank.nl)_ | _To retrieve neighborhood/wijk figures as context_ |
+| _Personal past year solar generation data_ | _Serve as a practical local reference benchmark (annual kWh per kWp) to ground and test yield assumptions_ | _Yes._ | _Personal/ privata data_ | _Personal home solar monitoring export of last year_ | _Process locally into an (if possible) anonymized benchmark value_ |
 
 ## 3. Process and Analysis
 
@@ -112,10 +110,9 @@ Show the relationships and processes that need to occur in your Digital Twin. Sa
 
 | Step | Method | Tool | Why this choice? |
 | --- | --- | --- | --- |
-| _Processing or visualization step_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
-| _Processing or visualization step_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
-| _Processing or visualization step_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
-| _Processing or visualization step_ | _Your answer here._ | _Your answer here._ | _Your answer here._ |
+| _Prepare 3D roof faces_ | _Load 3DBAG tile 9-896-740 (LoD 2.2) with AHN and PDOK context; derive roof-face area, tilt, and azimuth relative to south_ | _QGIS & Blender_ | _Familiarity with programs gained through the completion of previous exercises_ |
+| _Estimate panel capacity & yield_ | _Estimate panel count per roof face (using usable area factor and panel size), check shading, and estimate annual kWh using PVGIS and past-year home benchmark_ | _GIS attribute calculations & spreadsheet_ | _Clear, auditable, and easy to adjust under different south-orientation and shading assumptions._ |
+| _Publish open service & 3D view_ | _Publish an open service/output (e.g., WMS/WFS, 3D Tiles, or published web scene) and an interactive 3D view supporting the investment decision question_ | _Web Scene or open service_ | _Aligns with open standards/services_ |
 
 ## 4. Insights
 
@@ -131,8 +128,8 @@ Create the mockup by hand, in Figma or with a similar tool, and save an image in
 
 **How does the user interact with the Digital Twin?**
 
-_Your answer here._
+_A homeowner or neighborhood energy planner explores the 3D buildings in 3DBAG tile 9-896-740, selects a building or individual roof face, and uses the date, time, and shadow controls to see how sun exposure and neighboring structures affect each roof face across the day and seasons. Switching between My Roof, Neighbourhood, and Plan Scenario lets the user compare single-roof suitability against neighborhood-wide solar potential under a south-oriented scenario._
 
 **What are the expected outcomes?**
 
-_Your answer here._
+_The user gains a clear, spatially grounded overview of how many panels fit per roof face, how orientation and shading affect potential generation, and what a south-oriented scenario means for the neighborhood in tile 9-896-740, helping decide whether investing in solar panels is worth considering as a next step, while keeping model assumptions and limitations transparent._
