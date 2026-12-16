@@ -7,31 +7,29 @@
 
 ### Example 1: _Estimation of Shadows Cast by Urban Features (Biljecki et al., 2015)_
 
-**Link for access:** _doi:10.3390/ijgi4042842_
-
-_https://doi.org/10.3390/ijgi4042842_
+**Link for access:** _https://doi.org/10.3390/ijgi4042842_
 
 | Question | Answer |
 | --- | --- |
-| What is the goal of the Digital Twin? | _Your answer here._ |
-| What questions can it answer? | _Your answer here._ |
-| What is positive? | _Your answer here._ |
-| What would you have done differently? | _Your answer here._ |
-| Who are the target audience and stakeholders? | _Your answer here._ |
-| How are outcomes measured? | _Your answer here._ |
+| What is the goal of the Digital Twin? | _To model shadows cast by buildings and urban features across sun positions in order to support urban planning, evaluate proposed building designs on neighboring sunlight access, assess solar potential, and study thermal comfort or solar envelopes._ |
+| What questions can it answer? | _How much and where does a proposed or existing building cast shadows on surrounding buildings, streets, or open spaces at given times, and how does shading affect sunlight access or photovoltaic yield?_ |
+| What is positive? | _3D city models allow shadow casting from building volumes and urban features to be simulated across sun positions, supporting both visual planning checks and quantitative solar/shadow assessments._ |
+| What would you have done differently? | _Combine 3D building shadow models more closely with dynamic sun/time scenarios, surrounding vegetation/terrain detail, and clear decision thresholds for planning or energy applications._ |
+| Who are the target audience and stakeholders? | _Urban planners, municipalities, architects/developers, solar/energy analysts, and neighboring property owners._ |
+| How are outcomes measured? | _Through shaded ground area or volume, sunlight duration/access on neighboring facades or roofs, compliance with shadow rules/solar envelopes, and impacts on solar yield or thermal comfort._ |
 
-### Example 2: _name of the Digital Twin_
+### Example 2: _Estimation of the Propagation of Noise in an Urban Environment (Biljecki et al., 2015)_
 
-**Link for access:** _URL_
+**Link for access:** _https://doi.org/10.3390/ijgi4042842_
 
 | Question | Answer |
 | --- | --- |
-| What is the goal of the Digital Twin? | _Your answer here._ |
-| What questions can it answer? | _Your answer here._ |
-| What is positive? | _Your answer here._ |
-| What would you have done differently? | _Your answer here._ |
-| Who are the target audience and stakeholders? | _Your answer here._ |
-| How are outcomes measured? | _Your answer here._ |
+| What is the goal of the Digital Twin? | _To model how sound and noise propagate through an urban environment in three dimensions—accounting for building obstacles and elevation differences—and support noise mitigation such as placing noise barriers or traffic planning._ |
+| What questions can it answer? | _How do noise levels vary across locations and elevations around buildings and streets, which buildings or residents are exposed to high noise, and where can barriers reduce sound levels?_ |
+| What is positive? | _3D city models capture obstacles and vertical elevation differences where sound levels vary at the same horizontal coordinates, and adding semantic attributes (such as object type or wall material) can improve simulations._ |
+| What would you have done differently? | _Couple 3D acoustic propagation models more directly with up-to-date traffic/emission data and interactive mitigation scenarios to test barrier placements or speed/routing changes._ |
+| Who are the target audience and stakeholders? | _Environmental and traffic planners, municipal authorities, acoustic engineers, and citizens exposed to urban noise._ |
+| How are outcomes measured? | _By modeled sound/noise levels (e.g., dB across zones and elevations), alignment with environmental noise directives/thresholds, and reductions in noise exposure or affected buildings._ |
 
 ## 1. Decision Making
 
@@ -58,13 +56,11 @@ _To support homeowners and a neighborhood energy coordinator in deciding whether
 
 **Summary of the user requirements: what are the expected outcomes and measurements?**
 
-_Note_: this is not related to the performance of the Digital Twin nor to the quality of your work. Think of what are the users expectations and what are the things they want to see in the Digital Twin.
-
 _Users expect an interactive 3D neighborhood scene covering 3DBAG tile 9-896-740 where they can inspect individual buildings and their distinct roof surfaces (My roof mode) as well as the wider neighborhood (Neighbourhood and Plan scenario modes). For each roof face, users want to see its orientation rating relative to the sun, the estimated number of solar panels that fit, potential shadow impacts over time, and estimated annual generation (kWh/year) grounded in real past-year local generation data—accompanied by transparent model limitations so users can make an informed preliminary investment decision._
 
 **How will you measure these outcomes?**
 
-Define a few SMART indicators. Each indicator must be Specific, Measurable, Achievable, Realistic and Timely.
+In the Table below, a few SMART indicators are defined.
 
 | Indicator name | Description | Unit of measurement | Frequency |
 | --- | --- | --- | --- |
@@ -76,7 +72,7 @@ Define a few SMART indicators. Each indicator must be Specific, Measurable, Achi
 
 ### 2.1 Data needs
 
-Explain which data you need, whether it is available, and whether it is open source or proprietary.
+The Table below explains which data is needed, whether it is available, and whether it is open source or proprietary.
 
 | Data needed | Purpose in the Digital Twin | Available? (yes / no / partly) | Open source or proprietary | Source and link | How you will collect or access it |
 | --- | --- | --- | --- | --- | --- |
